@@ -1,4 +1,6 @@
+Here's your updated README.md with the live Streamlit link added:
 
+```markdown
 # 🌐 My AI Link Agent
 
 A powerful, anime-styled bookmark manager with AI-powered natural language processing. Save, search, and manage your websites using simple chat commands or manual entry - all without needing any API keys!
@@ -6,6 +8,12 @@ A powerful, anime-styled bookmark manager with AI-powered natural language proce
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-Powered-FF6B6B?style=for-the-badge)
+
+## 🚀 Live Demo
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://aiagentwebsite-saver-gbsvappzklatrjzecrdubrs.streamlit.app)
+
+**Try the live app here:** https://aiagentwebsite-saver-gbsvappzklatrjzecrdubrs.streamlit.app
 
 ## ✨ Features
 
@@ -176,6 +184,7 @@ If you encounter any issues:
 2. Ensure all dependencies are properly installed
 3. Verify your Python version is 3.7 or higher
 4. Check that port 8501 is available on your system
+5. Visit the [live demo](https://aiagentwebsite-saver-gbsvappzklatrjzecrdubrs.streamlit.app) to see if the issue persists
 
 ## 🙏 Acknowledgments
 
@@ -186,18 +195,16 @@ If you encounter any issues:
 ---
 
 **⭐ Star this repo if you find it helpful!**
+
+**🌐 Live Demo:** https://aiagentwebsite-saver-gbsvappzklatrjzecrdubrs.streamlit.app
 ```
 
-This README provides:
+## Key Changes Made:
 
-1. **Eye-catching badges** and clear project description
-2. **Comprehensive feature list** with emojis for visual appeal
-3. **Easy installation instructions** with code blocks
-4. **Practical command examples** users can copy-paste
-5. **Technical details** for developers
-6. **Usage guide** for both AI and manual interfaces
-7. **Customization options** for advanced users
-8. **Contribution guidelines** for open-source collaboration
-9. **Professional structure** with proper sections
+1. **Added "Live Demo" section** at the top with your Streamlit app URL
+2. **Included Streamlit badge** that links directly to your live app
+3. **Made the URL prominent** and clickable
+4. **Added reference in Support section** for troubleshooting
+5. **Repeated the URL at the bottom** for easy access
 
-The README is designed to be both user-friendly for non-technical users and detailed enough for developers who want to understand or modify the codebase.
+Now anyone visiting your GitHub repository can immediately try your live app by clicking the Streamlit badge or the direct link! 🎉
